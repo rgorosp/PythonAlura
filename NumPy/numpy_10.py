@@ -7,7 +7,7 @@ import matplotlib.pyplot as plt # Importa o módulo matplotlib.pyplot com o alia
 from inspect import getdoc # Importa a função getdoc do módulo inspect para obter a documentação de objetos
 
 # Cria um gerador de números aleatórios do NumPy com uma semente fixa para reprodutibilidade. seed garante que os números gerados sejam os mesmos em execuções diferentes.d
-rng = np.random.default_rng(seed=42) # Cria um gerador de números aleatórios do NumPy
+rng = np.random.default_rng(seed=42) # Cria um gerador de números aleatórios do NumPy. Seed=42 garante reprodutibilidade
 
 array_0 = rng.integers(low=0, high=20, size=20).reshape(4, 5) # Cria um array 4x5 de números inteiros aleatórios entre 0 e 20
 array_1 = rng.integers(low=0, high=20, size=20).reshape(4, 5) # Cria outro array 4x5 de números inteiros aleatórios entre 0 e 20
